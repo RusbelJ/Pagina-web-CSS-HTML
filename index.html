@@ -1,54 +1,102 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>El rincon del gamer</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Los videojuegos, un lugar fantástico | El Rincón del Gamer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <audio autoplay loop>
-        <source src="audio/musica.mp3" type="audio/mpeg">
-    </audio>
-    <header>
-        <img src="imagenes/Fondo.jpeg">
-        <h1>
-            Los videojuegos un lugar <br>
-            fantastico.
-        </h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="iniciar.html">Juegos Recomendados</a></li>
-                <li><a href="perfil.html">Video</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <div id="informacion">
-            <h4>Información</h4>
-            <p>
-                Es una plataforma dedicada a descubrir los videojuegos más relevantes del momento,
-                compartir los proyectos que estás desarrollando y explorar cómo otros creadores
-                diseñan sus propios juegos. Además, permite colaborar con la comunidad, aportar sugerencias
-                de mejora y realizar pruebas para identificar posibles fallos  y optimizar 
-                la experiencia de cada videojuego. 
-            </p>
-            <img src="imagenes/fondo.gif">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="glow-orb orb-1" aria-hidden="true"></div>
+  <div class="glow-orb orb-2" aria-hidden="true"></div>
+
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">🎮 El Rincón del Gamer</span>
+      <h1>Los videojuegos, un lugar fantástico</h1>
+      <p class="hero-subtitle">
+        Descubre títulos increíbles, comparte tus proyectos y colabora con una comunidad apasionada por el diseño y el arte interactivo.
+      </p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="#inicio" class="active">Inicio</a></li>
+      <li><a href="#juegos">Juegos recomendados</a></li>
+      <li><a href="#video">Vídeo</a></li>
+    </ul>
+  </nav>
+
+  <main id="inicio" class="container">
+    <div class="main-grid">
+
+      <section class="glass-card info-card">
+        <div class="card-header">
+          <span class="dot dot-cyan"></span>
+          <h2>Información</h2>
         </div>
-        <div>
-            <div id="motivacion">
-                <p>Los videojuegos no son solo un objeto de distraccion muchos son una 
-                obra de arte, la cual el creador desea compartir con sus usuarios.
-                <img src="imagenes/descargar.gif" >
-                </p>
-            </div>
-            <img src="imagenes/indi.jpeg" id="foto">
+        <p>
+          <strong>El Rincón del Gamer</strong> es una plataforma dedicada a descubrir los videojuegos más relevantes del momento, compartir tus proyectos y explorar cómo otros creadores diseñan los suyos.
+        </p>
+        <p>
+          Además, te permite colaborar con la comunidad, sugerir mejoras y probar juegos para detectar fallos y optimizar la experiencia de cada uno.
+        </p>
+        <div class="feature-tags">
+          <span>Descubrimiento</span>
+          <span>Proyectos indie</span>
+          <span>Beta testing</span>
+          <span>Comunidad</span>
         </div>
-    </main>
-    <section>   
+      </section>
+
+      <section class="glass-card arte">
+        <p class="quote-text">
+          “Los videojuegos no son solo una forma de distraerse, muchos son verdaderas obras de arte que sus creadores desean compartir con los jugadores.”
+        </p>
+        <img src="recursos_visuales/Arte.png" alt="Imagen de juegos en forma de arte">
+      </section>
+    </div>
+
+    <section id="juegos" class="section-block">
+      <h2 class="section-title">Juegos recomendados</h2>
+      <div class="games-grid">
+        <article class="glass-card game-card">
+          <span class="genre-badge">Metroidvania</span>
+          <h3>Hollow Knight</h3>
+          <p>Un mundo subterráneo dibujado a mano, lleno de secretos, combates precisos y una banda sonora inolvidable.</p>
+          <img src="recursos_visuales/hollow.jpg" alt="Imagen del videojuego hollow Knight">
+        </article>
+        <article class="glass-card game-card">
+          <span class="genre-badge">Plataformas</span>
+          <h3>Celeste</h3>
+          <p>Un desafío de precisión con una historia emotiva sobre la superación personal y un diseño de niveles magistral.</p>
+          <img src="recursos_visuales/Celeste.png" alt="Imagen del videojuego Celeste">
+        </article>
+        <article class="glass-card game-card">
+          <span class="genre-badge">Run &amp; Gun</span>
+          <h3>Cuphead</h3>
+          <p>Animación clásica inspirada en los años 30 combinada con batallas intensas contra jefes llenas de personalidad.</p>
+          <img src="recursos_visuales/Cuphead.jpg" alt="Imagen del videojuego Cuphead">
+        </article>
+      </div>
     </section>
-    <footer>
-        
-    </footer>
+
+<section id="video" class="section-block">
+  <h2 class="section-title">Vídeo de varios juegos indie</h2>
+  <div class="glass-card video-placeholder">
+    <video autoplay muted loop playsinline controls>
+      <source src="recursos_visuales/Video_indie.mp4" type="video/mp4">
+      Tu navegador no admite el elemento de video.
+    </video>
+  </div>
+</section>
+  </main>
+
 </body>
 </html>
